@@ -5,6 +5,7 @@ from .views import (
     EmployerDashboardView,
     JobCreateView,
     JobUpdateDeleteView,
+    PublicJobListView,
 )
 
 urlpatterns = [
@@ -17,6 +18,11 @@ urlpatterns = [
         'dashboard/employer/',
         EmployerDashboardView.as_view(),
         name='employer-dashboard'
+    ),
+    path(
+        'jobs/',
+        PublicJobListView.as_view(),
+        name='public-job-list'
     ),
     path(
         'jobs/create/',
