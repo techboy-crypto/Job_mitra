@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-*w+*4s2id(7a*gpslts4ysw^dysq-1m)u3&v+@%rzv)d^j$u_f
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["https://june-smilingly-survive.ngrok-free.dev", "june-smilingly-survive.ngrok-free.dev", '127.0.0.1',"127.0.0.1:8000"]
+ALLOWED_HOSTS = ["https://june-smilingly-survive.ngrok-free.dev", "june-smilingly-survive.ngrok-free.dev", '127.0.0.1',"127.0.0.1:8000","job-mitra-n4tr.onrender.com"]
 
 
 # Application definition
