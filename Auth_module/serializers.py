@@ -55,6 +55,8 @@ class JobSeekerRegisterSerializer(serializers.ModelSerializer):
 
         user = User.objects.create_user(
             username=validated_data['username'],
+            first_name='',
+            last_name='',
             email=validated_data['email'],
             password=validated_data['password'],
             phone=validated_data.get('phone'),
